@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastUpdated": "2026-11-29T14:42:01.925Z",
-    "totalRounds": 5028,
+    "lastUpdated": "2026-11-30T17:39:59.381Z",
+    "totalRounds": 5030,
     "year": "ndtceda26"
   },
   "rounds": [
@@ -70396,6 +70396,34 @@
       "previewUrl": "https://opencaselist.com/preview?path=ndtceda26%2FWestGeorgia%2FGaKe%2FWestGeorgia-GaKe-Neg-02---FR-Shirley-and-ADA-Champs-at-Wake-Forest-Round-8.docx",
       "downloadUrl": "https://api.opencaselist.com/v1/download?path=ndtceda26%2FWestGeorgia%2FGaKe%2FWestGeorgia-GaKe-Neg-02---FR-Shirley-and-ADA-Champs-at-Wake-Forest-Round-8.docx",
       "scrapedAt": "2026-11-29T14:24:29.007Z"
+    },
+    {
+      "year": "ndtceda26",
+      "school": "C S U Fullerton",
+      "team": "C S U Fullerton CaDo",
+      "tournament": "3. Monmouth",
+      "round": "Round 5",
+      "side": "Neg",
+      "opponent": "Monmouth FS",
+      "judge": "Kathryn Rubino",
+      "roundReport": "1AC -- Saudi Arabia 1NC -- Disclosure, Robot Unicorn K, Case 1NR -- Disclosure, Discord Screenshot (thx izzy) 1NR CX -- yoooo is that black clover 2NR -- Presumption, Disclosure",
+      "previewUrl": null,
+      "downloadUrl": null,
+      "scrapedAt": "2026-11-30T17:39:09.959Z"
+    },
+    {
+      "year": "ndtceda26",
+      "school": "Kansas",
+      "team": "Kansas BrSu (Connor Brown - Iman Suleman)",
+      "tournament": "4 - Wake Forest",
+      "round": "Round 8",
+      "side": "Neg",
+      "opponent": "Michigan State LM",
+      "judge": "Joey Tarnowski",
+      "roundReport": "1AC - Taiwan 1NC - T-Substantial, Contempt CP, Taiwan PIC, Politics DA, Deterrence DA, IR K, Advantage CP, 'At Least' PIC 2NR - T",
+      "previewUrl": "https://opencaselist.com/preview?path=ndtceda26%2FKansas%2FBrSu%2FKansas-BrSu-Neg-4---Wake-Forest-Round-8.docx",
+      "downloadUrl": "https://api.opencaselist.com/v1/download?path=ndtceda26%2FKansas%2FBrSu%2FKansas-BrSu-Neg-4---Wake-Forest-Round-8.docx",
+      "scrapedAt": "2026-11-30T17:39:15.618Z"
     }
   ]
 }
