@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-03T05:49:00.562Z",
-    "totalRounds": 5042,
+    "lastUpdated": "2026-12-04T06:32:12.418Z",
+    "totalRounds": 5044,
     "year": "ndtceda26"
   },
   "rounds": [
@@ -70592,6 +70592,34 @@
       "previewUrl": null,
       "downloadUrl": null,
       "scrapedAt": "2026-12-03T05:48:10.832Z"
+    },
+    {
+      "year": "ndtceda26",
+      "school": "Northern Iowa",
+      "team": "Northern Iowa Novices",
+      "tournament": "Big Tent Online",
+      "round": "All",
+      "side": "Aff",
+      "opponent": "Snow",
+      "judge": "Salt",
+      "roundReport": "**No Spreading** Please do not spread against the UNI novices entered into the 5th Big Tent Online tournament. Thank you for understanding. The aff will be the ADA Taiwan aff. They will likely read only one of the three advantages in the packet. If you have questions about their disclosure, please reach out to one of the coaches (Squid and Quinci) by emailing pantherdebatedocs@gmail.com",
+      "previewUrl": null,
+      "downloadUrl": null,
+      "scrapedAt": "2026-12-04T06:30:09.808Z"
+    },
+    {
+      "year": "ndtceda26",
+      "school": "Northern Iowa",
+      "team": "Northern Iowa Novices",
+      "tournament": "Big Tent Online",
+      "round": "All",
+      "side": "Neg",
+      "opponent": "Snow",
+      "judge": "Salt",
+      "roundReport": "**No Spreading** Please do not spread against the UNI novices entered into the 5th Big Tent Online tournament. Thank you for understanding. They have no pre-Big Tent 2NRs to disclose. They will likely read a DA/CP. If you have questions about their disclosure, please reach out to one of the coaches (Squid and Quinci) by emailing pantherdebatedocs@gmail.com",
+      "previewUrl": null,
+      "downloadUrl": null,
+      "scrapedAt": "2026-12-04T06:30:09.808Z"
     }
   ]
 }
