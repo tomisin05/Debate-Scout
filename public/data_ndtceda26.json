@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-06T14:50:29.914Z",
-    "totalRounds": 5090,
+    "lastUpdated": "2026-12-07T17:46:19.275Z",
+    "totalRounds": 5095,
     "year": "ndtceda26"
   },
   "rounds": [
@@ -71264,6 +71264,76 @@
       "previewUrl": "https://opencaselist.com/preview?path=ndtceda26%2FWichitaState%2FGrZd%2FWichitaState-GrZd-Neg-1---Harvard-College-Tournament-Round-4.docx",
       "downloadUrl": "https://api.opencaselist.com/v1/download?path=ndtceda26%2FWichitaState%2FGrZd%2FWichitaState-GrZd-Neg-1---Harvard-College-Tournament-Round-4.docx",
       "scrapedAt": "2026-12-06T14:49:17.228Z"
+    },
+    {
+      "year": "ndtceda26",
+      "school": "Kentucky",
+      "team": "Kentucky CoVi (Camden Coale - Isabella Villarreal)",
+      "tournament": "03---5th Big Tent Online",
+      "round": "Round 6",
+      "side": "Aff",
+      "opponent": "Northern Iowa DD",
+      "judge": "Burns",
+      "roundReport": "1AC--- Taiwan 1NC/2NC/1NR/2NR--- K---Dual State",
+      "previewUrl": "https://opencaselist.com/preview?path=ndtceda26%2FKentucky%2FCoVi%2FKentucky-CoVi-Aff-03---5th-Big-Tent-Online-Round-6.docx",
+      "downloadUrl": "https://api.opencaselist.com/v1/download?path=ndtceda26%2FKentucky%2FCoVi%2FKentucky-CoVi-Aff-03---5th-Big-Tent-Online-Round-6.docx",
+      "scrapedAt": "2026-12-07T17:45:27.550Z"
+    },
+    {
+      "year": "ndtceda26",
+      "school": "Kentucky",
+      "team": "Kentucky CoVi (Camden Coale - Isabella Villarreal)",
+      "tournament": "03---5th Big Tent Online",
+      "round": "Semis",
+      "side": "Aff",
+      "opponent": "NYU BD",
+      "judge": "Panel: Kuiper,Monteith,Schatz",
+      "roundReport": "1AC--- Taiwan 1NC--- K---Cap K---Secuirty CP---ADV T---Reduce/Aspec 2NC--- K---Cap K---Secuirty 1NR--- T---Reduce/Asepc 2NR--- K---Cap",
+      "previewUrl": "https://opencaselist.com/preview?path=ndtceda26%2FKentucky%2FCoVi%2FKentucky-CoVi-Aff-03---5th-Big-Tent-Online-Semis.docx",
+      "downloadUrl": "https://api.opencaselist.com/v1/download?path=ndtceda26%2FKentucky%2FCoVi%2FKentucky-CoVi-Aff-03---5th-Big-Tent-Online-Semis.docx",
+      "scrapedAt": "2026-12-07T17:45:27.550Z"
+    },
+    {
+      "year": "ndtceda26",
+      "school": "Kentucky",
+      "team": "Kentucky CoVi (Camden Coale - Isabella Villarreal)",
+      "tournament": "03---5th Big Tent Online",
+      "round": "Finals",
+      "side": "Aff",
+      "opponent": "MoState BN",
+      "judge": "Panel: Baker,Langone,Rinehart",
+      "roundReport": "1AC--- Taiwan 1NC--- PIC---T-Dome T---Reduce C/T---Deterrence C/T---Coup 2NC--- PIC---T-Dome C/T---Coup 1NR--- C/T---Deterrence 2NR--- PIC---T-Dome",
+      "previewUrl": "https://opencaselist.com/preview?path=ndtceda26%2FKentucky%2FCoVi%2FKentucky-CoVi-Aff-03---5th-Big-Tent-Online-Finals.docx",
+      "downloadUrl": "https://api.opencaselist.com/v1/download?path=ndtceda26%2FKentucky%2FCoVi%2FKentucky-CoVi-Aff-03---5th-Big-Tent-Online-Finals.docx",
+      "scrapedAt": "2026-12-07T17:45:27.550Z"
+    },
+    {
+      "year": "ndtceda26",
+      "school": "Missouri State",
+      "team": "Missouri State BaNe (Avery Bates - Nico Neal)",
+      "tournament": "01 Big Tent",
+      "round": "Semis",
+      "side": "Aff",
+      "opponent": "Northern Iowa DD",
+      "judge": "Baker, Will; Patten, Joe; Rinehart, Roy",
+      "roundReport": "1AC: Taiwan - Asymmetry 1NC/2NR: - Dual State K",
+      "previewUrl": "https://opencaselist.com/preview?path=ndtceda26%2FMissouriState%2FBaNe%2FMissouriState-BaNe-Aff-01-Big-Tent-Semis.docx",
+      "downloadUrl": "https://api.opencaselist.com/v1/download?path=ndtceda26%2FMissouriState%2FBaNe%2FMissouriState-BaNe-Aff-01-Big-Tent-Semis.docx",
+      "scrapedAt": "2026-12-07T17:45:31.840Z"
+    },
+    {
+      "year": "ndtceda26",
+      "school": "Missouri State",
+      "team": "Missouri State BaNe (Avery Bates - Nico Neal)",
+      "tournament": "01 Big Tent",
+      "round": "Finals",
+      "side": "Neg",
+      "opponent": "Kentucky CV",
+      "judge": "Baker, Will; Langone, Chris; Rinehart, Roy",
+      "roundReport": "1AC: Taiwan - Relations - Asymmetry 1NC: - T-Reduce - T-Dome PIC - Arms Control Bad - Grey Zone Turn Block: - T-Dome PIC - Arms Control Bad - Grey Zone Turn 2NR: - T-Dome PIC - Arms Control Bad",
+      "previewUrl": "https://opencaselist.com/preview?path=ndtceda26%2FMissouriState%2FBaNe%2FMissouriState-BaNe-Neg-01-Big-Tent-Finals.docx",
+      "downloadUrl": "https://api.opencaselist.com/v1/download?path=ndtceda26%2FMissouriState%2FBaNe%2FMissouriState-BaNe-Neg-01-Big-Tent-Finals.docx",
+      "scrapedAt": "2026-12-07T17:45:31.840Z"
     }
   ]
 }
