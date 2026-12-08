@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-07T17:46:19.275Z",
-    "totalRounds": 5095,
+    "lastUpdated": "2026-12-08T17:23:44.769Z",
+    "totalRounds": 5096,
     "year": "ndtceda26"
   },
   "rounds": [
@@ -71334,6 +71334,20 @@
       "previewUrl": "https://opencaselist.com/preview?path=ndtceda26%2FMissouriState%2FBaNe%2FMissouriState-BaNe-Neg-01-Big-Tent-Finals.docx",
       "downloadUrl": "https://api.opencaselist.com/v1/download?path=ndtceda26%2FMissouriState%2FBaNe%2FMissouriState-BaNe-Neg-01-Big-Tent-Finals.docx",
       "scrapedAt": "2026-12-07T17:45:31.840Z"
+    },
+    {
+      "year": "ndtceda26",
+      "school": "Arkansas",
+      "team": "Arkansas KaAk",
+      "tournament": "sneak peek",
+      "round": "Finals",
+      "side": "Aff",
+      "opponent": "who knows?",
+      "judge": "not sure yet",
+      "roundReport": "maybe youll see these faces next year",
+      "previewUrl": null,
+      "downloadUrl": null,
+      "scrapedAt": "2026-12-08T17:21:48.309Z"
     }
   ]
 }
