@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-09T19:36:13.041Z",
-    "totalRounds": 5096,
+    "lastUpdated": "2026-12-10T21:34:43.692Z",
+    "totalRounds": 5098,
     "year": "ndtceda26"
   },
   "rounds": [
@@ -71348,6 +71348,34 @@
       "previewUrl": null,
       "downloadUrl": null,
       "scrapedAt": "2026-12-08T17:21:48.309Z"
+    },
+    {
+      "year": "ndtceda26",
+      "school": "Dartmouth",
+      "team": "Dartmouth CaGo (Nora Cai - Leah Goldberg)",
+      "tournament": "3 - UK",
+      "round": "Finals",
+      "side": "Aff",
+      "opponent": "Michigan BS",
+      "judge": "Connelly Cowan, Jordan Di, Jared Spiers",
+      "roundReport": "1AC - Taiwan 1NC - Taiwan invasion good, T substantial, vagueness, Adv CP, nationalism K, Recission CP, Assurance DA, Midterms DA 2NR - Recission",
+      "previewUrl": "https://opencaselist.com/preview?path=ndtceda26%2FDartmouth%2FCaGo%2FDartmouth-CaGo-Aff-3---UK-Finals.docx",
+      "downloadUrl": "https://api.opencaselist.com/v1/download?path=ndtceda26%2FDartmouth%2FCaGo%2FDartmouth-CaGo-Aff-3---UK-Finals.docx",
+      "scrapedAt": "2026-12-10T21:32:42.830Z"
+    },
+    {
+      "year": "ndtceda26",
+      "school": "Dartmouth",
+      "team": "Dartmouth CaGo (Nora Cai - Leah Goldberg)",
+      "tournament": "4 - Harvard",
+      "round": "Quarters",
+      "side": "Aff",
+      "opponent": "Michigan CS",
+      "judge": "Brett Bricker, Connelly Cowan, Gabe Morbeck",
+      "roundReport": "1AC - Taiwan 1NC - Kill-Switch CP, Permitting Reform DA, Assurance DA, Maneuverable PIC, Courts CP 2NR - Permitting Reform DA",
+      "previewUrl": "https://opencaselist.com/preview?path=ndtceda26%2FDartmouth%2FCaGo%2FDartmouth-CaGo-Aff-4---Harvard-Quarters.docx",
+      "downloadUrl": "https://api.opencaselist.com/v1/download?path=ndtceda26%2FDartmouth%2FCaGo%2FDartmouth-CaGo-Aff-4---Harvard-Quarters.docx",
+      "scrapedAt": "2026-12-10T21:32:42.830Z"
     }
   ]
 }
