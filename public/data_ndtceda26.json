@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-10T21:34:43.692Z",
-    "totalRounds": 5098,
+    "lastUpdated": "2026-12-11T22:37:16.120Z",
+    "totalRounds": 5102,
     "year": "ndtceda26"
   },
   "rounds": [
@@ -71376,6 +71376,62 @@
       "previewUrl": "https://opencaselist.com/preview?path=ndtceda26%2FDartmouth%2FCaGo%2FDartmouth-CaGo-Aff-4---Harvard-Quarters.docx",
       "downloadUrl": "https://api.opencaselist.com/v1/download?path=ndtceda26%2FDartmouth%2FCaGo%2FDartmouth-CaGo-Aff-4---Harvard-Quarters.docx",
       "scrapedAt": "2026-12-10T21:32:42.830Z"
+    },
+    {
+      "year": "ndtceda26",
+      "school": "Emory",
+      "team": "Emory MaRa (Sean Mansoor - Adhitya Ravikumar)",
+      "tournament": "Shirley",
+      "round": "Round 7",
+      "side": "Neg",
+      "opponent": "George Mason WW",
+      "judge": "Jacob Wilkus",
+      "roundReport": "1AC Taiwan 2NR Taiwan Politics DA",
+      "previewUrl": "https://opencaselist.com/preview?path=ndtceda26%2FEmory%2FMaRa%2FEmory-MaRa-Neg-Shirley-Round-7.docx",
+      "downloadUrl": "https://api.opencaselist.com/v1/download?path=ndtceda26%2FEmory%2FMaRa%2FEmory-MaRa-Neg-Shirley-Round-7.docx",
+      "scrapedAt": "2026-12-11T22:35:03.614Z"
+    },
+    {
+      "year": "ndtceda26",
+      "school": "Emory",
+      "team": "Emory MaRa (Sean Mansoor - Adhitya Ravikumar)",
+      "tournament": "Shirley",
+      "round": "Round 8",
+      "side": "Aff",
+      "opponent": "Dartmouth BC",
+      "judge": "AJ Byrne",
+      "roundReport": "1AC Taiwan 2NR Assurances DA",
+      "previewUrl": "https://opencaselist.com/preview?path=ndtceda26%2FEmory%2FMaRa%2FEmory-MaRa-Aff-Shirley-Round-8.docx",
+      "downloadUrl": "https://api.opencaselist.com/v1/download?path=ndtceda26%2FEmory%2FMaRa%2FEmory-MaRa-Aff-Shirley-Round-8.docx",
+      "scrapedAt": "2026-12-11T22:35:03.614Z"
+    },
+    {
+      "year": "ndtceda26",
+      "school": "Binghamton",
+      "team": "Binghamton McZa",
+      "tournament": "5th Big Tent Online",
+      "round": "All",
+      "side": "Aff",
+      "opponent": "",
+      "judge": "",
+      "roundReport": "",
+      "previewUrl": "https://opencaselist.com/preview?path=ndtceda26%2FBinghamton%2FMcZa%2FBinghamton-McZa-Aff-5th-Big-Tent-Online-All-Rounds.docx",
+      "downloadUrl": "https://api.opencaselist.com/v1/download?path=ndtceda26%2FBinghamton%2FMcZa%2FBinghamton-McZa-Aff-5th-Big-Tent-Online-All-Rounds.docx",
+      "scrapedAt": "2026-12-11T22:35:08.949Z"
+    },
+    {
+      "year": "ndtceda26",
+      "school": "Binghamton",
+      "team": "Binghamton McZa",
+      "tournament": "Hello",
+      "round": "All",
+      "side": "Aff",
+      "opponent": "If you would like accomidations",
+      "judge": "We're more than happy to help",
+      "roundReport": "Just let us know asap",
+      "previewUrl": null,
+      "downloadUrl": null,
+      "scrapedAt": "2026-12-11T22:35:08.949Z"
     }
   ]
 }
