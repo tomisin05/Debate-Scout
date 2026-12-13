@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-13T20:17:08.252Z",
-    "totalRounds": 5102,
+    "lastUpdated": "2026-12-13T20:33:20.488Z",
+    "totalRounds": 5101,
     "year": "ndtceda26"
   },
   "rounds": [
@@ -61240,20 +61240,6 @@
       "previewUrl": "https://opencaselist.com/preview?path=ndtceda26%2FEmory%2FMaRa%2FEmory-MaRa-Aff-Shirley-Round-8.docx",
       "downloadUrl": "https://api.opencaselist.com/v1/download?path=ndtceda26%2FEmory%2FMaRa%2FEmory-MaRa-Aff-Shirley-Round-8.docx",
       "scrapedAt": "2026-12-11T22:35:03.614Z"
-    },
-    {
-      "year": "ndtceda26",
-      "school": "Binghamton",
-      "team": "Binghamton McZa",
-      "tournament": "Hello",
-      "round": "All",
-      "side": "Aff",
-      "opponent": "If you would like accomidations",
-      "judge": "We're more than happy to help",
-      "roundReport": "Just let us know asap",
-      "previewUrl": null,
-      "downloadUrl": null,
-      "scrapedAt": "2026-12-11T22:35:08.949Z"
     },
     {
       "year": "ndtceda26",
