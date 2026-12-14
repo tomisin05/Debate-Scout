@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-13T20:33:20.488Z",
-    "totalRounds": 5101,
+    "lastUpdated": "2026-12-14T23:45:58.881Z",
+    "totalRounds": 5102,
     "year": "ndtceda26"
   },
   "rounds": [
@@ -71418,6 +71418,20 @@
       "previewUrl": "https://opencaselist.com/preview?path=ndtceda26%2FWichitaState%2FGrZd%2FWichitaState-GrZd-Neg-1---Harvard-College-Tournament-Round-4.docx",
       "downloadUrl": "https://api.opencaselist.com/v1/download?path=ndtceda26%2FWichitaState%2FGrZd%2FWichitaState-GrZd-Neg-1---Harvard-College-Tournament-Round-4.docx",
       "scrapedAt": "2026-12-13T20:16:55.656Z"
+    },
+    {
+      "year": "ndtceda26",
+      "school": "U T D",
+      "team": "U T D KhRa",
+      "tournament": "01---Harvard",
+      "round": "Round 3",
+      "side": "Neg",
+      "opponent": "Bye",
+      "judge": "Bye",
+      "roundReport": "Bye",
+      "previewUrl": null,
+      "downloadUrl": null,
+      "scrapedAt": "2026-12-14T23:45:06.886Z"
     }
   ]
 }
