@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-21T13:44:21.516Z",
-    "totalRounds": 5102,
+    "lastUpdated": "2026-12-22T13:07:04.843Z",
+    "totalRounds": 5103,
     "year": "ndtceda26"
   },
   "rounds": [
@@ -71432,6 +71432,20 @@
       "previewUrl": "https://opencaselist.com/preview?path=ndtceda26%2FWichitaState%2FZdMa%2FWichitaState-ZdMa-Neg-2---Kentucky-Round-6.docx",
       "downloadUrl": "https://api.opencaselist.com/v1/download?path=ndtceda26%2FWichitaState%2FZdMa%2FWichitaState-ZdMa-Neg-2---Kentucky-Round-6.docx",
       "scrapedAt": "2026-12-20T11:18:55.295Z"
+    },
+    {
+      "year": "ndtceda26",
+      "school": "Dartmouth",
+      "team": "Dartmouth JiHa",
+      "tournament": "! - contact info",
+      "round": "Finals",
+      "side": "Aff",
+      "opponent": "The State of Utah",
+      "judge": "Ishan Sharma (the Utah one) (free Elliot)",
+      "roundReport": "2n - dan jiang - he/him 2a - ellie hatton - she/her chain + questions: dartmouthjh.debate@gmail.com debatedocs@googlegroups.com",
+      "previewUrl": null,
+      "downloadUrl": null,
+      "scrapedAt": "2026-12-22T13:06:10.413Z"
     }
   ]
 }
