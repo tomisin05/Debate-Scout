@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-31T13:37:56.268Z",
-    "totalRounds": 5103,
+    "lastUpdated": "2027-01-01T14:07:32.663Z",
+    "totalRounds": 5104,
     "year": "ndtceda26"
   },
   "rounds": [
@@ -71446,6 +71446,20 @@
       "previewUrl": "https://opencaselist.com/preview?path=ndtceda26%2FNorthwestern%2FChPe%2FNorthwestern-ChPe-Aff-1---Harvard-Round-5.docx",
       "downloadUrl": "https://api.opencaselist.com/v1/download?path=ndtceda26%2FNorthwestern%2FChPe%2FNorthwestern-ChPe-Aff-1---Harvard-Round-5.docx",
       "scrapedAt": "2026-12-27T12:15:52.803Z"
+    },
+    {
+      "year": "ndtceda26",
+      "school": "North Texas",
+      "team": "North Texas HaHu",
+      "tournament": "0 -- Contacts",
+      "round": "All",
+      "side": "Aff",
+      "opponent": "",
+      "judge": "",
+      "roundReport": "add all these to chains -- send analytics for accessibility ! huntgabe02@gmail.com hasper.debate@gmail.com untdebatedocs@gmail.com",
+      "previewUrl": null,
+      "downloadUrl": null,
+      "scrapedAt": "2027-01-01T14:05:29.892Z"
     }
   ]
 }
